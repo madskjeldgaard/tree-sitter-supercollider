@@ -515,7 +515,7 @@ classes as arguments
   (
    {|a, b, c|}.value(SinOsc, LFTri, Saw)
   )
-  ---
+---
   (source_file
    (code_block
     (function_call
